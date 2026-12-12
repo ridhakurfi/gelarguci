@@ -184,7 +184,7 @@ function App() {
 
                       {hasExplanation && (
                         <span className="toggle-text">
-                          {isOpen ? "Tutup pengertian ↑" : "Lihat pengertian →"}
+                          {isOpen ? "Tutup arti ↑" : "Lihat arti →"}
                         </span>
                       )}
                     </span>
